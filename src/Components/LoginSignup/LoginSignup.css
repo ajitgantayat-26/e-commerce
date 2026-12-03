@@ -1,0 +1,123 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    margin: auto;
+    padding-bottom: 30px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.text {
+    font-size: 28px;
+    font-weight: 700;
+    color: #161f9b;
+}
+
+.underline {
+    width: 61px;
+    height: 6px;
+    background-color: #161f9b;
+    border-radius: 9px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 23px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 310px;
+    height: 55px;
+    border-radius: 15px;
+    background: #eaeaea;
+}
+
+.input input {
+    width: 274px;
+    height: 35px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #797979;
+    font-size: 16px;
+}
+
+.error {
+    margin-left: 48px;
+    font-size: 12px;
+    color: #d93025;
+}
+
+.forget-password {
+    padding-left: 10px;
+    margin-top: 10px;
+    font-size: 18px;
+    color: #797979;
+}
+
+.forget-password span {
+    color: #161f9b;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.submit-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.submit-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: 31px;
+    color: #fff;
+    background-color: #434aaf;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.submit-primary {
+    width: 180px;
+    margin: 10px auto 0;
+}
+
+.gray {
+    background-color: #eaeaea;
+    color: #676767;
+}
